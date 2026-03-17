@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Seminario Bíblico Internacional Aletheia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65');
+      background-size: cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 40px;
+    }
+
+    nav {
+      background: #1a252f;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #2c3e50;
+    }
+
+    .programas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    button {
+      background: #2c3e50;
+      color: white;
+      border: none;
+      padding: 12px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #1a252f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Seminario Bíblico Internacional Aletheia</h1>
+  <p>Formando líderes con fundamento en la Palabra de Dios</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#programas">Programas</a>
+  <a href="#inscripcion">Inscripción</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+  <h2>Bienvenidos</h2>
+  <p>
+    Somos una institución dedicada a la formación bíblica sólida, preparando hombres y mujeres
+    para servir con excelencia en el ministerio y en la obra de Dios.
+  </p>
+</section>
+
+<section id="nosotros">
+  <h2>Nosotros</h2>
+  <p><strong>Misión:</strong> Formar líderes cristianos con fundamentos bíblicos, teológicos y ministeriales.</p>
+  <p><strong>Visión:</strong> Expandir el conocimiento de la Palabra de Dios a nivel internacional.</p>
+  <p><strong>Valores:</strong> Integridad, excelencia, servicio, fe y compromiso.</p>
+</section>
+
+<section id="programas">
+  <h2>Programas Académicos</h2>
+  <div class="programas">
+    <div class="card">
+      <h3>Diplomado en Teología</h3>
+      <p>Estudio profundo de las Escrituras y doctrina cristiana.</p>
+    </div>
+    <div class="card">
+      <h3>Formación Ministerial</h3>
+      <p>Preparación práctica para el servicio en la iglesia.</p>
+    </div>
+    <div class="card">
+      <h3>Estudios Bíblicos Avanzados</h3>
+      <p>Interpretación y análisis de la Biblia a nivel avanzado.</p>
+    </div>
+  </div>
+</section>
+
+<section id="inscripcion">
+  <h2>Formulario de Inscripción</h2>
+  <form>
+    <input type="text" placeholder="Nombre completo" required>
+    <input type="email" placeholder="Correo electrónico" required>
+    <input type="tel" placeholder="Teléfono">
+    <textarea placeholder="¿Por qué deseas estudiar?" rows="4"></textarea>
+    <button type="submit">Enviar inscripción</button>
+  </form>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Email: info@aletheia.org</p>
+  <p>Teléfono: +57 300 000 0000</p>
+  <p>Ubicación: Colombia</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Seminario Bíblico Internacional Aletheia</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/573000000000" target="_blank">💬</a>
+
+</body>
+</html>
